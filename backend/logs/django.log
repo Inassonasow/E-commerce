@@ -1,0 +1,874 @@
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\models.py changed, reloading.
+Watching for file changes with StatReloader
+Not Found: /main.bc048cd333c47cea9860.hot-update.json
+Not Found: /main.bc048cd333c47cea9860.hot-update.json
+"GET /main.bc048cd333c47cea9860.hot-update.json HTTP/1.1" 404 2617
+"GET /main.bc048cd333c47cea9860.hot-update.json HTTP/1.1" 404 2617
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+Watching for file changes with StatReloader
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+Not Found: /main.15ed93914360f2c31a4e.hot-update.json
+"GET /main.15ed93914360f2c31a4e.hot-update.json HTTP/1.1" 404 2617
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+Not Found: /main.15ed93914360f2c31a4e.hot-update.json
+"GET /main.15ed93914360f2c31a4e.hot-update.json HTTP/1.1" 404 2617
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/categories/ HTTP/1.1" 200 52
+"GET /api/categories/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/categories/ HTTP/1.1" 200 52
+"GET /api/categories/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 52
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Watching for file changes with StatReloader
+Not Found: /favicon.ico
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /favicon.ico HTTP/1.1" 404 2527
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/?search=iphone&ordering=newest HTTP/1.1" 200 385
+"GET /api/products/?ordering=newest HTTP/1.1" 200 2637
+"GET /api/products/?category=3&ordering=newest HTTP/1.1" 200 366
+"GET /api/products/?category=5&ordering=newest HTTP/1.1" 200 368
+"GET /api/products/?ordering=price_asc HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/?min_price=100&ordering=newest HTTP/1.1" 200 1056
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\admin.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\admin.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\apps.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\apps.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\apps.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\admin.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\admin.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\models.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\models.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\models.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\models.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\__init__.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\__init__.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\views.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\migrations\__init__.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\migrations\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\migrations\__init__.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\migrations\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\migrations\__init__.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\migrations\__init__.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Watching for file changes with StatReloader
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2826
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"OPTIONS /auth/register/ HTTP/1.1" 200 0
+Not Found: /auth/register/
+"POST /auth/register/ HTTP/1.1" 404 2836
+Not Found: /auth/register/
+"POST /auth/register/ HTTP/1.1" 404 2836
+Not Found: /auth/register/
+"POST /auth/register/ HTTP/1.1" 404 2836
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /auth/login/ HTTP/1.1" 200 0
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\wsgi.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\serializers.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\orders\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\serializers.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /auth/login/ HTTP/1.1" 200 0
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+"OPTIONS /auth/register/ HTTP/1.1" 200 0
+Not Found: /auth/register/
+"POST /auth/register/ HTTP/1.1" 404 2836
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /auth/login/ HTTP/1.1" 200 0
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Not Found: /auth/login/
+"POST /auth/login/ HTTP/1.1" 404 2827
+Method Not Allowed: /api/auth/login/
+"GET /api/auth/login/ HTTP/1.1" 405 49
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4234
+Internal Server Error: /api/auth/login/
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\views.py", line 154, in post
+    token, created = Token.objects.get_or_create(user=user)
+AttributeError: type object 'Token' has no attribute 'objects'
+"POST /api/auth/login/ HTTP/1.1" 500 93895
+Bad Request: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 400 237
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4234
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Internal Server Error: /api/auth/login/
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\views.py", line 154, in post
+    token, created = Token.objects.get_or_create(user=user)
+AttributeError: type object 'Token' has no attribute 'objects'
+"POST /api/auth/login/ HTTP/1.1" 500 95430
+Internal Server Error: /api/auth/login/
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\env\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\HP\Desktop\mesCours\E-commerce\backend\user_auth\views.py", line 154, in post
+    token, created = Token.objects.get_or_create(user=user)
+AttributeError: type object 'Token' has no attribute 'objects'
+"POST /api/auth/login/ HTTP/1.1" 500 95430
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+"POST /api/auth/login/ HTTP/1.1" 200 282
+"OPTIONS /api/api/categories/ HTTP/1.1" 200 0
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/auth/me/ HTTP/1.1" 200 446
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+"POST /api/auth/register/ HTTP/1.1" 201 294
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/auth/me/ HTTP/1.1" 200 884
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"GET /api/auth/me/ HTTP/1.1" 200 884
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Watching for file changes with StatReloader
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"OPTIONS /api/api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+"GET /api/auth/me/ HTTP/1.1" 200 884
+"GET /api/auth/me/ HTTP/1.1" 200 884
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Not Found: /api/api/categories/
+"GET /api/api/categories/ HTTP/1.1" 404 9642
+Watching for file changes with StatReloader
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/auth/me/ HTTP/1.1" 200 884
+"GET /api/categories/ HTTP/1.1" 200 745
+"OPTIONS /api/products/ HTTP/1.1" 200 0
+"GET /api/auth/me/ HTTP/1.1" 200 884
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/cart/add/ HTTP/1.1" 200 0
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+"POST /api/auth/login/ HTTP/1.1" 200 294
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+"GET /api/auth/me/ HTTP/1.1" 200 914
+"GET /api/auth/me/ HTTP/1.1" 200 914
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+"GET /api/auth/me/ HTTP/1.1" 200 914
+"GET /api/auth/me/ HTTP/1.1" 200 914
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+"OPTIONS /api/cart/update/1/ HTTP/1.1" 200 0
+Not Found: /api/cart/update/1/
+"PUT /api/cart/update/1/ HTTP/1.1" 404 9639
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\products\serializers.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+Too Many Requests: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 429 67
+"OPTIONS /api/auth/register/ HTTP/1.1" 200 0
+Too Many Requests: /api/auth/register/
+"POST /api/auth/register/ HTTP/1.1" 429 67
+Too Many Requests: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 429 67
+Too Many Requests: /api/auth/login/
+"POST /api/auth/login/ HTTP/1.1" 429 67
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Not Found: /
+"GET / HTTP/1.1" 404 2775
+Too Many Requests: /api/categories/
+"GET /api/categories/ HTTP/1.1" 429 67
+Too Many Requests: /api/products/
+"GET /api/products/ HTTP/1.1" 429 67
+Too Many Requests: /api/auth/login/
+"GET /api/auth/login/ HTTP/1.1" 429 67
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Not Found: /
+"GET / HTTP/1.1" 404 2775
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+Method Not Allowed: /api/auth/login/
+"GET /api/auth/login/ HTTP/1.1" 405 49
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+C:\Users\HP\Desktop\mesCours\E-commerce\backend\ecommerce\settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"POST /api/auth/login/ HTTP/1.1" 200 282
+"OPTIONS /api/products/ HTTP/1.1" 200 0
+"OPTIONS /api/products/ HTTP/1.1" 200 0
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"POST /api/auth/login/ HTTP/1.1" 200 282
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"POST /api/auth/login/ HTTP/1.1" 200 282
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Unauthorized: /api/auth/logout/
+"POST /api/auth/logout/ HTTP/1.1" 401 58
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/?search=CASQUE&ordering=newest HTTP/1.1" 200 387
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+Watching for file changes with StatReloader
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+"POST /api/auth/login/ HTTP/1.1" 200 282
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"OPTIONS /api/categories/ HTTP/1.1" 200 0
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"OPTIONS /api/products/ HTTP/1.1" 200 0
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/cart/add/ HTTP/1.1" 200 0
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+Bad Request: /api/cart/add/
+"POST /api/cart/add/ HTTP/1.1" 400 97
+Not Found: /products.html
+"GET /products.html HTTP/1.1" 404 2832
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"OPTIONS /api/auth/me/ HTTP/1.1" 200 0
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/auth/me/ HTTP/1.1" 200 446
+"GET /api/categories/ HTTP/1.1" 200 745
+"GET /api/products/ HTTP/1.1" 200 2637
+"GET /api/products/ HTTP/1.1" 200 2637
